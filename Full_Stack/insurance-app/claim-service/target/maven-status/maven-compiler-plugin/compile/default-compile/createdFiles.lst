@@ -1,0 +1,3 @@
+com\insurance\claim\Claim.class
+com\insurance\claim\ClaimServiceApplication.class
+com\insurance\claim\ClaimRepository.class

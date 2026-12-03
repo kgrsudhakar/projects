@@ -30,3 +30,7 @@ management:
 springdoc:
   swagger-ui:
     path: /swagger-ui.html
+
+jwt:
+  secret: my-insurance-platform-secret-key-2026-production-change-this
+  expiration: 3600000

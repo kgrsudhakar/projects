@@ -44,4 +44,19 @@ public class GlobalExceptionHandler {
                 .badRequest()
                 .body(errors);
     }
+
+
+    @ExceptionHandler(IllegalArgumentException.class)
+public ResponseEntity<Map<String, Object>> handleIllegalArgument(
+        IllegalArgumentException ex) {
+
+    Map<String, Object> response = new HashMap<>();
+
+    response.put("status", 400);
+    response.put("message", ex.getMessage());
+
+    return ResponseEntity
+            .badRequest()
+            .body(response);
+}
 }
